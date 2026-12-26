@@ -1,0 +1,95 @@
+{
+ "at": 1798293668192,
+ "list": [
+  {
+   "host": "media.mkim.click",
+   "port": 443,
+   "secret": "ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b",
+   "ru": [
+    8,
+    8
+   ],
+   "from": 1798083040827
+  },
+  {
+   "host": "mkima.davay.click",
+   "port": 443,
+   "secret": "ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b",
+   "ru": [
+    8,
+    8
+   ],
+   "from": 1798048774786
+  },
+  {
+   "host": "151.248.116.149",
+   "port": 443,
+   "secret": "ee00d85706e58f9b5ead3b6c8a08d984df636c6f75642e6d61696c2e7275",
+   "ru": [
+    8,
+    8
+   ],
+   "from": 1798129872214
+  },
+  {
+   "host": "download.antenna-mzt.live",
+   "port": 443,
+   "secret": "ee1c6761642b274970692424d6ee5dc05e646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665",
+   "ru": [
+    8,
+    8
+   ],
+   "from": 1798223068845
+  },
+  {
+   "host": "drift.heronglade.space",
+   "port": 443,
+   "secret": "ee6fadbef58a18996e50991bf44461d55f706574726f766963682e7275",
+   "ru": [
+    8,
+    8
+   ],
+   "from": 1798251374048
+  },
+  {
+   "host": "birchbrook.dornavolt.com",
+   "port": 8443,
+   "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d626972636862726f6f6b2e646f726e61766f6c742e636f6d",
+   "ru": [
+    8,
+    8
+   ],
+   "from": 1798293668192
+  },
+  {
+   "host": "orchid.sorrelbay.xyz",
+   "port": 8443,
+   "secret": "eed5807cd8ecfdb9637c270be7d14be62c617669746f2e7275",
+   "ru": [
+    8,
+    8
+   ],
+   "from": 1798290515507
+  },
+  {
+   "host": "laurelbreeze.sorrelbay.xyz",
+   "port": 8443,
+   "secret": "ee827bb7e0257a090d747ba7dde413ab0562726f777365722e79616e6465782e7275",
+   "ru": [
+    8,
+    8
+   ],
+   "from": 1798275005338
+  },
+  {
+   "host": "media.davay.click",
+   "port": 443,
+   "secret": "ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b",
+   "ru": [
+    8,
+    8
+   ],
+   "from": 1798284310422
+  }
+ ]
+}
